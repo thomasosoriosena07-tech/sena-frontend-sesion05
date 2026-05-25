@@ -1,0 +1,145 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    padding: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* requerido */
+    gap: 16px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 1.6rem;
+    color: #0f172a;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap; /* requerido */
+    gap: 16px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #0f172a;
+}
+
+/* PERFIL */
+.perfil {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* requerido */
+    align-items: center; /* requerido */
+    gap: 10px;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #cbd5e1;
+}
+
+.perfil h2 {
+    font-size: 1.5rem;
+}
+
+.perfil p {
+    color: #64748b;
+}
+
+/* GALERÍA */
+.galeria {
+    display: flex;
+    flex-wrap: wrap; /* requerido */
+    gap: 20px; /* requerido */
+    justify-content: center;
+}
+
+/* TARJETAS */
+.tarjeta {
+    background: white;
+    width: 300px;
+    display: flex;
+    flex-direction: column; /* requerido */
+    gap: 14px;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    transition: 0.2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-3px);
+}
+
+.img-card {
+    width: 100%;
+    height: 160px;
+    background: #dbeafe;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    font-size: 1.2rem;
+    color: #0f172a;
+}
+
+.tarjeta p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.tarjeta button {
+    border: none;
+    background: #0f172a;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tarjeta button:hover {
+    opacity: 0.9;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+}
